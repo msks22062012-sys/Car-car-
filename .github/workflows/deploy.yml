@@ -24,7 +24,7 @@ jobs:
       - name: Unpack website
         run: |
           mkdir site
-          unzip -o modern-3d-car-website-github-ready.zip -d site
+          unzip -o car-website-3-styles.zip
 
       - name: Setup Node
         uses: actions/setup-node@v4
